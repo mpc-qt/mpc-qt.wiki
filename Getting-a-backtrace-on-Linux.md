@@ -1,5 +1,3 @@
-On Linux:
-
 If you can reproduce a crash or hang:
 - Open a terminal window
 - Type `gdb mpc-qt`
