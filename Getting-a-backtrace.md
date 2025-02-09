@@ -28,4 +28,5 @@ If the hang happens rarely, once it happens:
 - Type `pidof -s mpc-qt` to get the process id
 - Type `sudo gdb -p [process id]`
 - Type `c` then press enter
+
 Then proceed like above starting from "If it's a hang".
