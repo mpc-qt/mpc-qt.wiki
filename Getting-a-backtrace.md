@@ -1,3 +1,5 @@
+On Linux:
+
 If you can reproduce a crash or hang:
 - Open a terminal window
 - Type `gdb mpc-qt`
@@ -20,3 +22,10 @@ Example of a stack trace without line numbers (default build):
 [6] from 0x00005555555e6ef4 in Flow::run()
 [7] from 0x00005555555b9fe3 in main
 ````
+
+If the hang happens rarely, once it happens:
+- Open a terminal window
+- Type `pidof -s mpc-qt` to get the process id
+- Type `sudo gdb -p [process id]`
+- Type `c` then press enter
+Then proceed like above starting from "If it's a hang".
