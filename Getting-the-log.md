@@ -1,6 +1,6 @@
 # From the log file
 
-- Enable the logging file in the Logging settings (near the bottom)
+- Enable the logging file in the Logging settings (near the bottom) then close mpc-qt
 - Open and close mpc-qt
 - By default, the log file is in ~/Documents/mpc-qt-log.txt
 
