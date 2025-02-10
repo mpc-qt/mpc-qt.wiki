@@ -1,4 +1,4 @@
-If you can reproduce a crash or hang:
+# If you can reproduce a crash or hang:
 - Open a terminal window
 - Type `gdb mpc-qt`
 - Type `y` then press enter
@@ -21,7 +21,7 @@ Example of a stack trace without line numbers (default build):
 [7] from 0x00005555555b9fe3 in main
 ````
 
-If the hang happens rarely, once it happens:
+# If the hang happens rarely, once it happens:
 - Open a terminal window
 - Type `pidof -s mpc-qt` to get the process id
 - Type `sudo gdb -p [process id]`
