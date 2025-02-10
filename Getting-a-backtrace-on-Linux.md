@@ -1,7 +1,7 @@
 If you can reproduce a crash or hang:
 - Open a terminal window
 - Type `gdb mpc-qt`
-- Type `n` then press enter
+- Type `y` then press enter
 - Type `r` then press enter
 - Reproduce the crash or hang
 - - If it's a hang, press ctrl+c in the terminal once mpc-qt hangs
