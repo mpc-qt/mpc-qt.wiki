@@ -5,6 +5,7 @@
 - Type `r` then press enter
 - Reproduce the crash or hang
 - - If it's a hang, press ctrl+c in the terminal once mpc-qt hangs
+- Type `bt` then press enter
 - Select and copy (ctrl+c or ctrl+shift+c) the stack section in the terminal
 
 To paste the stack trace in a GitHub comment, click twice the code button before pasting the stack trace, and again twice after it so that there are four ` characters both on the lines before and after the stack trace.
