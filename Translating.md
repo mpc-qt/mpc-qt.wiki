@@ -1,7 +1,7 @@
 # Using Weblate
 You can use [Weblate](https://hosted.weblate.org/engage/mpc-qt/) for the translation.  
 Then, Weblate will automatically make commits under your username with your translations.  
-Once we add the new translation to the build list on master (don't hesitate to open a [discussion](https://github.com/mpc-qt/mpc-qt/discussions) if we forget to add it), you'll be able to test either the [AppImage](https://github.com/mpc-qt/mpc-qt/actions/workflows/appimage.yml) or the [Windows](https://github.com/mpc-qt/mpc-qt/actions/workflows/windows-msys2.yml) version after each commit from Weblate. You just have to click on the latest commit from Weblate in the list and download the artifact at the bottom.  
+Once we add the new translation to the build list on master (don't hesitate to open a [discussion](https://github.com/mpc-qt/mpc-qt/discussions) if we forget to add it), you'll be able to test one of the [development versions](https://mpc-qt.github.io/downloads#dev-builds) after each commit from Weblate.
 Weblate usually makes commits once a day.
 
 # With a pull request
