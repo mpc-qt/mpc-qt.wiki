@@ -6,3 +6,7 @@
 **Q: Where are the settings stored?**
 
 **A:** The settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile). MPC-QT doesn't use the `mpv.conf` file.
+
+**Q: Does MPC-QT support Windows 7?**
+
+**A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
