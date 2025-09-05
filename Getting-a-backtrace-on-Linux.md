@@ -52,3 +52,6 @@ Example of a good stack trace with line numbers (debug symbols file (`mpc-qt.dbg
 - Type `c` then press enter
 
 Then proceed like above starting from "If it's a hang".
+
+# If the problem happens in a different thread:
+Replace `bt` by `thread apply all bt`
