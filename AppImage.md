@@ -1,0 +1,1 @@
+You have to mark the AppImage file as executable in the file properties (permissions tab). Then it will run like a normal executable, without any additional software needed.
