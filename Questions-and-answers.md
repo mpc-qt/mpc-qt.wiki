@@ -7,10 +7,10 @@
 
 **A:** The settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile). MPC-QT doesn't use the `mpv.conf` file.
 
-**Q: Does MPC-QT support Windows 7?**
-
-**A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
-
 **Q: Does MPC-QT support loading the mpv config files?**
 
 **A:** No, but you can set custom mpv options taken from those files (in the format option=value) in Options > Tweaks.
+
+**Q: Does MPC-QT support Windows 7?**
+
+**A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
