@@ -14,3 +14,9 @@
 **Q: Does MPC-QT support Windows 7?**
 
 **A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
+
+**Q: Why don't you provide a package for my Linux distribution?**
+
+**A:** There's not much sense to provide distribution-specific packages as they wouldn't get updated automatically.
+We already provide a standard AppImage file executable (you just need to mark it as executable) which works on every distribution and is calibrated to work on Debian-based distributions with older libraries.
+The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mpc_qt.mpc-qt) includes newer libraries - so that we're not limited by the distribution libraries - and is updated automatically like packages provided by the distribution.
