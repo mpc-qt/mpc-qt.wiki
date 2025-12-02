@@ -1,0 +1,5 @@
+You may need to enable compressed audio passthrough if your A/V receiver or speakers system doesn't support multichannel PCM.
+<br/>To do so, **enable "Use S/PDIF when available" in Audio settings**.
+
+You may also need to encode multi-channel audio to AC-3 depending on your A/V receiver or speakers system capabilities.
+<br/>To do so, **add `lavcac3enc=yes:640:2` to the custom mpv options in the Tweaks settings**.
