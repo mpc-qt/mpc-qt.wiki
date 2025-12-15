@@ -2,7 +2,7 @@
 
 - Enable the logging file in the Logging settings (near the bottom of Options) then close mpc-qt
 - Open mpc-qt and reproduce the problem then close it
-- By default, the log file is in ~/Documents/mpc-qt-log.txt
+- By default, the log file is in ~/Documents/mpc-qt.log. 
 
 # From the terminal
 
