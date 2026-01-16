@@ -11,7 +11,7 @@
 
 **Q: Does MPC-QT support loading the mpv config files?**
 
-**A:** No, but you can set custom mpv options taken from those files (in the format option=value) in Options > Tweaks.
+**A:** No, but you can set custom mpv options taken from those files (in the format option=value with a space between them) in Options > Tweaks.
 
 **Q: Does MPC-QT support loading the mpv script files?**
 
