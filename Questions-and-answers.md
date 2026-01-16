@@ -5,7 +5,9 @@
 
 **Q: Where are the settings stored?**
 
-**A:** The settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile). MPC-QT doesn't use the `mpv.conf` file.
+**A:** Linux: the settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile).
+<br/>Windows: the settings are stored in `%APPDATA%\Roaming\mpc-qt\`
+<br/>MPC-QT doesn't use the `mpv.conf` file.
 
 **Q: Does MPC-QT support loading the mpv config files?**
 
