@@ -15,7 +15,7 @@
 
 **Q: Does MPC-QT support loading the mpv script files?**
 
-**A:** Only very partially, if they are in a newly created scripts folder in the MPC-QT settings folder (see above). <strike>You can also enable options to send key and mouse events to mpv in Tweaks settings</strike> (that setting doesn't do anything right now). You can check for errors in the MPC-QT log.
+**A:** Only very partially, if they are in a newly created scripts folder in the MPC-QT settings folder (see above). You can also enable options to send key and mouse events to mpv in Tweaks settings. You can check for errors in the MPC-QT log.
 
 **Q: Does MPC-QT support Windows 7?**
 
