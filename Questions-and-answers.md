@@ -13,6 +13,10 @@
 
 **A:** No, but you can set custom mpv options taken from those files (in the format option=value) in Options > Tweaks.
 
+**Q: Does MPC-QT support loading the mpv script files?**
+
+**A:** Yes, partially, if they are in a newly created scripts folder in the MPC-QT settings folder (see above). You can also enable options to forward key and mouse events to mpv in Tweaks settings. You can check for errors in the MPC-QT log.
+
 **Q: Does MPC-QT support Windows 7?**
 
 **A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
