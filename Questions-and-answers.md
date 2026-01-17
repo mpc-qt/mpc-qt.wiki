@@ -17,7 +17,7 @@
 
 **A:** Only very partially, if they are in a newly created scripts folder in the MPC-QT settings folder (see above). You can also enable options to send key and mouse events to mpv in Tweaks settings. You can check for errors in the MPC-QT log.
 
-**Q: Do I need to uninstall the previous version of MPC-QT to install the newer one (Windows installer)?**
+**Q: Do I need to uninstall the previous version of MPC-QT before installing the newer one (Windows installer)?**
 
 **A:** No, the installer removes all files from the installation folder before installing the new version. It's also faster as the file associations don't need to be set again.
 
