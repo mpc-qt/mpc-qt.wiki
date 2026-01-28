@@ -9,3 +9,7 @@ mv ~/.icons/* ~/.local/share/icons/
 rmdir ~/.icons
 ln -s ~/.local/share/icons/ ~/.icons
 ````
+
+## "Remove File" doesn't work
+If the file isn't mounted in /media, /run/media or /mnt or in a standard XDG location of your profile, you may need to use Flatseal to allow write access to MPC-QT.
+Note that the Flatpak version removes files directly instead of moving them to the recycle bin.
