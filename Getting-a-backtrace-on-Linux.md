@@ -1,5 +1,5 @@
 # If you can reproduce a crash or hang:
-- Download the mpc-qt executable and the symbols file and extract the two files in the same folder
+- [Download](https://mpc-qt.github.io/downloads) the mpc-qt executable and the symbols file and extract the two files in the same folder
 - Open a terminal window
 - Type `gdb [path of the mpc-qt executable you extracted in the first step]`
 - Type `r` then press enter to run mpc-qt
