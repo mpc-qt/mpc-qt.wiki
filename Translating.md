@@ -1,8 +1,7 @@
 # Using Weblate
 You can use [Weblate](https://hosted.weblate.org/engage/mpc-qt/) for the translation.  
-Then, Weblate will automatically make commits under your username with your translations.  
-Once we add the new translation to the build list on master (don't hesitate to open a [discussion](https://github.com/mpc-qt/mpc-qt/discussions) if we forget to add it), you'll be able to test one of the [development versions](https://mpc-qt.github.io/downloads#dev-builds) after each commit from Weblate.  
-Weblate usually makes commits once a day.
+Then, Weblate will automatically make commits once a day under your username with your translations.  
+You'll be able to test one of the [development versions](https://mpc-qt.github.io/downloads#dev-builds) after each commit from Weblate.
 
 # With a pull request
 The alternative way is to modify directly the .ts file in /translations.  
