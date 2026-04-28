@@ -1,38 +1,38 @@
 
-**Q: Does MPC-QT support HDR?**
+### Q: Does MPC-QT support HDR?
 
 **A:** Yes, like mpv, MPC-QT does support HDR. By default, it uses the HDR metadata if available. You can also enable an [mpv feature](https://mpv.io/manual/master/#options-hdr-compute-peak) to compute the HDR peak and frame average brightness per-frame. This option is in Options > Playback > Output > Color correction > HDR Compute Peak.
 
-**Q: Where are the settings stored?**
+### Q: Where are the settings stored?
 
 **A:** Linux: the settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile).
 <br/>Windows: the settings are stored in `%APPDATA%\Roaming\mpc-qt\`
 <br/>MPC-QT doesn't use the `mpv.conf` file.
 
-**Q: Does MPC-QT support loading the mpv config files?**
+### Q: Does MPC-QT support loading the mpv config files?
 
 **A:** No, but you can set custom mpv options taken from those files (in the format option=value with a space between them) in Options > Tweaks.
 You can for instance change the default settings for `ytdl-raw-options` which are<br />
 `ytdl-raw-options=js-runtimes=quickjs,remote-components=ejs:github`
 
-**Q: Does MPC-QT support loading the mpv script files?**
+### Q: Does MPC-QT support loading the mpv script files?
 
 **A:** Only very partially, if they are in a newly created scripts folder in the MPC-QT settings folder (see above). You can also enable options to send key and mouse events to mpv in Tweaks settings. You can check for errors in the MPC-QT log.
 
-**Q: Do I need to uninstall the previous version of MPC-QT before installing the newer one (Windows installer)?**
+### Q: Do I need to uninstall the previous version of MPC-QT before installing the newer one (Windows installer)?
 
 **A:** No, the installer removes all files from the installation folder before installing the new version. It's also faster as the file associations don't need to be set again.
 
-**Q: Does MPC-QT support Windows 7?**
+### Q: Does MPC-QT support Windows 7?
 
 **A:** Not directly, but [VxKex](https://github.com/i486/VxKex) says it adds support for it (64-bit version).
 
-**Q: Why don't you provide a package for my Linux distribution?**
+### Q: Why don't you provide a package for my Linux distribution?
 
 **A:** There's not much sense to provide distribution-specific packages as they wouldn't get updated automatically.
 We already provide a standard AppImage file executable (you just need to mark it as executable) - with embedded update information - which works on every distribution and is calibrated to work on Debian-based distributions with older libraries.
 The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mpc_qt.mpc-qt) includes newer libraries - so that we're not limited by the distribution libraries - and is updated automatically like packages provided by your distribution.
 
-**Q: Can I change the colors of the interface?**
+### Q: Can I change the colors of the interface?
 
 **A:** Yes, there's a [guide which explains how to customize the colors](https://github.com/mpc-qt/mpc-qt/discussions/913).
