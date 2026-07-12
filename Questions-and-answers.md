@@ -1,7 +1,7 @@
 
 ### Q: Does MPC-QT support HDR?
 
-**A:** Yes, like mpv, MPC-QT does support HDR. By default, it uses the HDR metadata if available. You can also enable an [mpv feature](https://mpv.io/manual/master/#options-hdr-compute-peak) to compute the HDR peak and frame average brightness per-frame. This option is in Options > Playback > Output > Color correction > HDR Compute Peak.
+**A:** Yes, like mpv, MPC-QT does support HDR (HDR10 - [libmpv doesn’t support Dolby Vision yet](https://github.com/mpc-qt/mpc-qt/issues/591)). By default, it uses the HDR metadata if available. You can also enable an [mpv feature](https://mpv.io/manual/master/#options-hdr-compute-peak) to compute the HDR peak and frame average brightness per-frame. This option is in Options > Playback > Output > Color correction > HDR Compute Peak.
 
 ### Q: Where are the settings stored?
 
