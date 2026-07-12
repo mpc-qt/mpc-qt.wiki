@@ -1,4 +1,4 @@
-With the mouse over the bottom left "Playing / Paused" status message, a tooltip is shown the hardware/software decoding state.
+With the mouse over the bottom left "Playing / Paused" status message, a tooltip is shown with the hardware/software decoding state.
 
 <img width="224" height="112" alt="Capture d&#39;écran_20260712_074833" src="https://github.com/user-attachments/assets/583ea6b7-3601-4956-a941-b2aba834ae51" />
 
