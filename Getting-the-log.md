@@ -4,6 +4,8 @@
 - Open mpc-qt and reproduce the problem then close it
 - By default, the log file is in ~/Documents/mpc-qt.log. 
 
+<img width="488" height="541" alt="image" src="https://github.com/user-attachments/assets/fa05c326-b1bf-407c-9e7c-cc8007ba6c12" />
+
 # From the terminal
 
 - Open a terminal window
