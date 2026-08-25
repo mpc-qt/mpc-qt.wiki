@@ -16,3 +16,7 @@ They're kept so that translators don't have to retranslate them in case they're 
 **Q: How can I change the UI language?**
 
 **A:** MPC-QT uses the language of your system if available. You can force it to use English in the options.
+
+# Translation status
+
+[![Translation status](https://hosted.weblate.org/widget/mpc-qt/multi-auto.svg)](https://hosted.weblate.org/engage/mpc-qt/)
