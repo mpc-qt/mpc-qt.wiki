@@ -3,7 +3,7 @@ To change the colors of the interface:
 * Enable "Use custom colors", scroll down and click on "Reset to System" if needed.
 Then change the colors by clicking on the rectangles.
 As shown at the top, the first row is for active element (the most useful colors).
-You can also set a color to fully transparent by setting its alpha canal to 0.
+You can also set a color to fully transparent by setting its alpha channel to 0.
 
 <img width="733" height="702" alt="image" src="https://github.com/user-attachments/assets/09d0a26e-e332-47d7-8ed8-acc47adc832c" />
 
