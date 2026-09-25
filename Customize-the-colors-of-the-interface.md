@@ -4,6 +4,7 @@ To change the colors of the interface:
 Then change the colors by clicking on the rectangles.
 As shown at the top, the first row is for active element (the most useful colors).
 You can also set a color to fully transparent by setting its alpha channel to 0.
+* When enabling both the dark colors and the custom colors, the "Reset to System" button gets renamed to "Dark colors" and loads the built-in dark colors in the color settings to let you edit them. You can then disable the dark colors to use your customized dark colors.
 
 <img width="733" height="702" alt="image" src="https://github.com/user-attachments/assets/09d0a26e-e332-47d7-8ed8-acc47adc832c" />
 
