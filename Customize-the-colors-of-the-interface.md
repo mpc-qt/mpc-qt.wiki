@@ -12,7 +12,7 @@ You can also set a color to fully transparent by setting its alpha channel to 0.
 
 ## Guide to customize interface colors
 
-Made by @cipricus in [#803 (comment)](https://github.com/mpc-qt/mpc-qt/issues/803#issuecomment-3877805148)
+Made by [@cipricus](https://github.com/cipricus) in [#803 (comment)](https://github.com/mpc-qt/mpc-qt/issues/803#issuecomment-3877805148)
 
 
 
@@ -21,5 +21,5 @@ In addition to it:
 - the Light, Mid and Midlight colors are used for the colors and audio balance sliders in the settings.
 - the Light color is used for the tooltip border with dark palettes.
 
-<img width="1920" height="1062" alt="583895479-09be2eec-9bf6-4e25-8bd2-7cf56a064e34" src="https://github.com/user-attachments/assets/52000af4-97e2-4b12-81d5-2cc9ebf106b6" />
+<img width="768" height="424" alt="583895479-09be2eec-9bf6-4e25-8bd2-7cf56a064e34" src="https://github.com/user-attachments/assets/52000af4-97e2-4b12-81d5-2cc9ebf106b6" />
 
