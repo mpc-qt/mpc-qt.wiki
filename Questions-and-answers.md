@@ -35,4 +35,10 @@ The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mp
 
 ### Q: Can I change the colors of the interface?
 
-**A:** Yes, there's a [guide which explains how to customize the colors](https://github.com/mpc-qt/mpc-qt/discussions/913).
+**A:** Yes, there's a [guide which explains how to customize the colors](https://github.com/mpc-qt/mpc-qt/wiki/Customize-the-colors-of-the-interface).
+
+### Q: Is MPC-QT compatible with SVP (SmoothVideo Project)?
+
+**A:** Yes! You just need to change two SVP settings:
+- the path to mpv's JSON IPC to point to `/tmp/cmdrkotori.mpc-qt.mpv`
+- the path to the player to point to `/usr/bin/mpc-qt`
