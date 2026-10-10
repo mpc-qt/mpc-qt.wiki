@@ -47,7 +47,7 @@ Example of a good stack trace with line numbers (debug symbols file (`mpc-qt.dbg
 
 # If the hang happens rarely, once it happens:
 - Open a terminal window
-- Type `sudo gdb -p $(pidof mpc-qt)`
+- Type `sudo -E gdb -p $(pidof mpc-qt)`
 - Enter your account password
 - Type `c` then press enter
 
