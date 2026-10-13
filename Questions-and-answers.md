@@ -11,9 +11,7 @@
 
 ### Q: Does MPC-QT support loading the mpv config files?
 
-**A:** No, but you can set custom mpv options taken from those files (in the format option=value with a space between them) in Options > Tweaks.
-You can for instance change the default settings for `ytdl-raw-options` which are<br />
-`ytdl-raw-options=js-runtimes=quickjs,remote-components=ejs:github`
+**A:** Yes (development version), and you can also set custom mpv options taken from those files (in the format option=value with a space between them) in Options > Tweaks.
 
 ### Q: Does MPC-QT support loading the mpv script files?
 
