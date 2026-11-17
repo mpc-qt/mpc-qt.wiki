@@ -7,11 +7,10 @@
 
 **A:** Linux: the settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile).
 <br/>Windows: the settings are stored in `%APPDATA%\Roaming\mpc-qt\`
-<br/>MPC-QT doesn't use the `mpv.conf` file.
 
-### Q: Does MPC-QT support loading the mpv config files?
+### Q: Does MPC-QT support loading the mpv config file (mpv.conf)?
 
-**A:** Yes (development version), and you can also set custom mpv options taken from those files (in the format option=value with a space between them) in Options > Tweaks.
+**A:** Yes (development version), and you can also set custom mpv options taken from that file (in the format option=value with a space between them) in Options > Tweaks.
 
 ### Q: Does MPC-QT support loading the mpv script files?
 
@@ -28,8 +27,11 @@
 ### Q: Why don't you provide a package for my Linux distribution?
 
 **A:** There's not much sense to provide distribution-specific packages as they wouldn't get updated automatically.
-We already provide a standard AppImage file executable (you just need to mark it as executable) - with embedded update information - which works on every distribution. The auto update settings (development version) can be changed in `~/.config/auto-updates-policy/io.github.mpc_qt.mpc-qt-update-setting` (removing this file will reset them).
-The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mpc_qt.mpc-qt) can be updated automatically like packages provided by your distribution.
+We already provide a standard AppImage file executable (you just need to mark it as executable) - with embedded update information - which works on every distribution. The auto update settings (development version) can be changed in `~/.config/auto-updates-policy/io.github.mpc_qt.mpc-qt-update-setting` (removing this file will reset them).  
+
+The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mpc_qt.mpc-qt) can be updated automatically like packages provided by your distribution.  
+
+If you'd like an official package for your distribution, see [Maintaining a distribution package](https://github.com/mpc-qt/mpc-qt/wiki/Contributing#maintaining-a-distribution-package).  
 
 ### Q: Can I change the colors of the interface?
 
