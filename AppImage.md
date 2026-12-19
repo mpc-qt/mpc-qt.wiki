@@ -1,1 +1,3 @@
-You have to mark the AppImage file as executable in the file properties (permissions tab). Then it will run like a normal executable, without any additional software needed.
+You have to mark the AppImage file as executable in the file properties (permissions tab). Then it will run like a normal executable, without any additional software needed. 
+
+It has embedded update information and works on every distribution. The auto update settings (development version or 27.01 and later) can be changed in `~/.config/auto-updates-policy/io.github.mpc_qt.mpc-qt-update-setting` (removing this file will reset them). 
