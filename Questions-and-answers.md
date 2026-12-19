@@ -11,7 +11,7 @@ See also the [AppImage auto-update settings](https://github.com/mpc-qt/mpc-qt/wi
 
 ### Q: Does MPC-QT support loading the mpv config file (mpv.conf)?
 
-**A:** Yes (development version), and you can also set custom mpv options taken from that file (in the format option=value with a space between them) in Options > Tweaks.
+**A:** Yes (27.01 and later), and you can also set custom mpv options taken from that file (in the format option=value with a space between them) in Options > Tweaks.
 
 ### Q: Does MPC-QT support loading the mpv script files?
 
