@@ -28,7 +28,7 @@
 
 **A:** There's not much sense to provide distribution-specific packages as they wouldn't get updated automatically.  
 
-We already provide a standard AppImage file executable (you just need to mark it as executable) - with embedded update information - which works on every distribution. The auto update settings (development version) can be changed in `~/.config/auto-updates-policy/io.github.mpc_qt.mpc-qt-update-setting` (removing this file will reset them).  
+We already provide a standard [AppImage](https://github.com/mpc-qt/mpc-qt/wiki/AppImage) file executable (you just need to mark it as executable) - with embedded update information - which works on every distribution.
 
 The [Flatpak version available on Flathub](https://flathub.org/apps/io.github.mpc_qt.mpc-qt) can be updated automatically like packages provided by your distribution.  
 
