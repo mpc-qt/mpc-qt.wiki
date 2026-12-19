@@ -5,8 +5,9 @@
 
 ### Q: Where are the settings stored?
 
-**A:** Linux: the settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile).
-<br/>Windows: the settings are stored in `%APPDATA%\Roaming\mpc-qt\`
+**A:** Linux: the settings are stored in `~/.config/mpc-qt/` (`~/` is the root folder of your user profile).  
+Windows: the settings are stored in `%APPDATA%\Roaming\mpc-qt\`  
+See also the [AppImage auto-update settings](https://github.com/mpc-qt/mpc-qt/wiki/AppImage).
 
 ### Q: Does MPC-QT support loading the mpv config file (mpv.conf)?
 
